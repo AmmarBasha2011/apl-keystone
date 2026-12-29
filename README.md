@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة keystone للغة APL
 
 مجمّع التعليمات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `keystone`.
